@@ -1,3 +1,5 @@
+
+
 # Cloud Functions For Firebase Boilerplate
 
 [Cloud Functions For Firebase Boilerplate](#cloud-functions-for-firebase-boilerplate)
@@ -88,7 +90,7 @@ Place your service account files in the `service-account` folder, based on envir
 
 After setting up the environment, service accounts and permissions, testing becomes the next thing.
 
-Run `npm run local` in your terminal to run functions locally.
+Run `npm run local` from the `functions` directory to run functions locally.
 
 ### Example Folder Structure
 
